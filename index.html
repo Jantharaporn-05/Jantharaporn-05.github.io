@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -46,8 +47,14 @@
       padding: 28px 20px; box-shadow: 0 12px 30px rgba(18,33,26,.07);
     }
     aside img {
-      width: 204px; height: 204px; object-fit: cover; border-radius: 24px;
-      margin: 0 auto 18px; border: 4px solid #fff;
+      display: block;
+      width: 204px;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 24px;
+      margin: 0 auto 18px;
+      border: 4px solid #fff;
       outline: 2px solid rgba(31,163,102,.35); outline-offset: 3px;
       box-shadow: 0 12px 26px rgba(18,120,75,.2);
     }
@@ -58,7 +65,7 @@
       background: linear-gradient(135deg, var(--gold), #ffe08a); color: #3d2c00;
       font-weight: 600; font-size: .92rem; box-shadow: 0 3px 10px rgba(245,195,75,.3);
     }
-    aside p { color: var(--muted); font-size: .95rem; margin: 14px 0 20px; line-height: 1.65; }
+    aside p { color: var(--muted); font-size: .95rem; margin: 14px 0 18px; line-height: 1.65; }
     aside .uni { display: block; font-size: .93rem; font-weight: 600; color: var(--ink); white-space: nowrap; margin-top: 2px; }
     .btn-main {
       display: block; padding: 11px 14px; border-radius: 12px;
@@ -66,6 +73,18 @@
       box-shadow: 0 6px 16px rgba(18,120,75,.24);
     }
     .btn-main:hover { filter: brightness(.95); transform: translateY(-2px); }
+
+    /* ลิงก์ PDF เรซูเม่แบบเล็ก แยกต่างหาก */
+    .cv-links {
+      margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line);
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      font-size: .82rem; color: var(--muted);
+    }
+    .cv-links a {
+      padding: 2px 9px; border-radius: 99px; background: var(--bg);
+      border: 1px solid var(--line); color: var(--muted); font-size: .8rem; font-weight: 600;
+    }
+    .cv-links a:hover { background: var(--soft); border-color: var(--green); color: var(--green); }
 
     /* การ์ดเนื้อหาด้านขวา */
     main { display: grid; gap: 20px; }
@@ -149,7 +168,7 @@
   <div class="layout">
     <!-- ฝั่งซ้าย: รูปใหญ่ + ข้อมูลหลัก -->
     <aside>
-      <img src="PIC_Jantharaporn-05/d3195ea2-71fc-4fb8-8f03-16140f32d891.jpg" alt="จันทราภรณ์ ผาสีดา">
+      <img src="PIC_Jantharaporn-05/resume_pic1.png" alt="จันทราภรณ์ ผาสีดา">
       <h1>จันทราภรณ์ ผาสีดา</h1>
       <div class="en">Jantharaporn Phaseeda</div>
       <span class="badge">แพรว (Pawe)</span>
@@ -159,6 +178,12 @@
         <span class="uni">มหาวิทยาลัยราชภัฏอุดรธานี</span>
       </p>
       <a href="#projects" class="btn-main">ดูผลงานที่ผ่านมา</a>
+      <!-- เปลี่ยน href="ไฟล์.pdf" เป็นชื่อไฟล์ PDF เรซูเม่ของคุณ -->
+      <div class="cv-links">
+        <span>Resume PDF:</span>
+        <a href="https://drive.google.com/file/d/1ba2zSx5M5lLbofofGI7ounEdqspqGGEc/view" target="_blank" rel="noopener">TH ↗</a>
+        <a href="https://drive.google.com/file/d/1fnJkJn-YxOKw8vbjMOkmALme69Ks0yQW/view" target="_blank" rel="noopener">EN ↗</a>
+      </div>
     </aside>
 
     <!-- ฝั่งขวา: รายละเอียด -->
